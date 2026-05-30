@@ -1,4 +1,4 @@
-# Website Perpustakaa
+# Website Perpustakaan
 
 ## Isi Repository
 - `macos-mamp`: versi untuk macOS dengan MAMP.
