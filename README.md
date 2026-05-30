@@ -1,6 +1,4 @@
-# Website Perpustakaan
-
-Repository ini berisi dua versi website perpustakaan untuk kebutuhan pengecekan dan presentasi.
+# Website Perpustakaa
 
 ## Isi Repository
 - `macos-mamp`: versi untuk macOS dengan MAMP.
